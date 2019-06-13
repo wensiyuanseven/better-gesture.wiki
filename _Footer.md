@@ -1,1 +1,1 @@
-![bg](https://github.com/wensiyuanseven/tech-idea/blob/master/bg.jpeg)
+# 笔记+文档
